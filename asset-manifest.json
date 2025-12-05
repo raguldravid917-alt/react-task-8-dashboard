@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-task-8-dashboard/static/css/main.ef98764f.css",
+    "main.js": "/react-task-8-dashboard/static/js/main.eb59bd8d.js",
+    "index.html": "/react-task-8-dashboard/index.html",
+    "main.ef98764f.css.map": "/react-task-8-dashboard/static/css/main.ef98764f.css.map",
+    "main.eb59bd8d.js.map": "/react-task-8-dashboard/static/js/main.eb59bd8d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ef98764f.css",
+    "static/js/main.eb59bd8d.js"
+  ]
+}
