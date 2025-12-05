@@ -1,0 +1,205 @@
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, sans-serif;
+  background: radial-gradient(circle at top left, #00e3ae, #1b1740 55%, #02010f);
+  min-height: 100vh;
+  color: #f8fbff;
+}
+
+.dash-app {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.dash-nav {
+  margin: 14px 16px 0;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(18px);
+  background: rgba(4, 8, 38, 0.9);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.dash-logo {
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  font-size: 17px;
+}
+
+.dash-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.4);
+  font-size: 12px;
+}
+
+/* Main */
+.dash-main {
+  padding: 18px 16px 26px;
+}
+
+/* Stat cards */
+.dash-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.dash-card {
+  padding: 16px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #02dac5, #00796b);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.dash-card:nth-child(2) {
+  background: linear-gradient(135deg, #f2a365, #d38312);
+}
+
+.dash-card:nth-child(3) {
+  background: linear-gradient(135deg, #7e57c2, #4527a0);
+}
+
+.dash-card-label {
+  font-size: 13px;
+  opacity: 0.9;
+  margin-bottom: 4px;
+}
+
+.dash-card-value {
+  margin: 0;
+}
+
+/* Layout */
+.dash-layout {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 18px;
+}
+
+/* Panels */
+.dash-panel {
+  background: rgba(6, 10, 45, 0.92);
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7);
+  margin-bottom: 14px;
+}
+
+.dash-panel-title {
+  margin: 0 0 10px;
+}
+
+/* Left side */
+.dash-left {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Controls */
+.dash-label {
+  display: block;
+  font-size: 12px;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  color: #cfd8ff;
+}
+
+.dash-input,
+.dash-select {
+  width: 100%;
+  padding: 8px 11px;
+  border-radius: 999px;
+  border: none;
+  font-size: 13px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+/* option styling */
+.dash-select option {
+  background: #050917;
+  color: #ffffff;
+}
+
+/* Right side table panel */
+.dash-table-panel {
+  background: rgba(6, 10, 45, 0.95);
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.8);
+}
+
+.dash-muted {
+  color: #b0bec5;
+  font-size: 13px;
+}
+
+.dash-error {
+  color: #ff8a80;
+}
+
+/* Table */
+.dash-table-wrap {
+  margin-top: 8px;
+  max-height: 420px;
+  overflow: auto;
+}
+
+.dash-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.dash-table thead {
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.dash-table th,
+.dash-table td {
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dash-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.dash-title-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dash-thumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .dash-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .dash-nav {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
